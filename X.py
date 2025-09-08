@@ -3,5 +3,5 @@ y=int(input("entre com y"))
 aux=y
 y=x
 x=aux
-print("x agora é:"+str(x)+"in")
-print("y agora é:"+str(y)+"in")
+print("x agora é:"+str(x)+" \n")
+print("y agora é:"+str(y)+" \n")
